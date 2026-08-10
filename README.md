@@ -8,7 +8,7 @@ Creative Developer | Visionary | Software Engineer
 I've been studying on my own for a while now and finally endured a certification course to fully immerse myself in the tech world.
 
 * 🌍  I'm based in Sarasota, FL
-* 🖥️  See my portfolio [HERE](http://https://madscalls.github.io/madisoncallahandev/)
+* 🖥️  See my portfolio [HERE](https://madscalls.github.io/madisoncallahandev/)
 * ✉️  You can contact me at [madscalls@gmail.com](mailto:madscalls@gmail.com)
 * 👥  I'm looking to collaborate on any cool ideas you may have!
 
